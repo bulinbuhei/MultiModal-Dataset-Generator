@@ -1,0 +1,33 @@
+{
+  "robot": "Dobot CR5 with TG9801 gripper",
+  "object": "Tennis Ball",
+  "object_source": "Tennis Ball.fbx",
+  "object_visual_parts": 2,
+  "object_extents_m": [
+    0.066667,
+    0.067,
+    0.066727
+  ],
+  "object_mass_kg": 0.057,
+  "randomized": false,
+  "random_seed": null,
+  "initial_object_position_m": [
+    0.531,
+    -0.093,
+    0.2533635
+  ],
+  "grasp_mode": "physics",
+  "physics_contact_overtravel_m": 0.0025,
+  "grasp_method": "position-controlled mirrored fingers + contact-triggered squeeze + physical friction",
+  "arm_ik": "mocap full-pose target + 6-DoF weld equality",
+  "grasped": true,
+  "bilateral_contact": true,
+  "max_contact_force_n": 8.0535,
+  "released": true,
+  "max_lift_m": 0.2,
+  "transfer_distance_m": 0.1805,
+  "final_height_error_m": -0.0002,
+  "median_arm_error_mm": 1.1347,
+  "max_arm_error_mm": 2.7663,
+  "rendered_frames": 149
+}

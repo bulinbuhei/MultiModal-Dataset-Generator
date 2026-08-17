@@ -1,0 +1,418 @@
+{
+  "grasp_mode": "physics",
+  "success_definition": "bilateral contact + lift >= 0.12 m + transfer >= 0.12 m + final placement tolerance",
+  "overall": {
+    "successes": 0,
+    "trials": 20,
+    "success_rate": 0.0
+  },
+  "per_object": {
+    "hkvl75-fixed-demo": {
+      "successes": 0,
+      "trials": 20,
+      "success_rate": 0.0
+    }
+  },
+  "trials": [
+    {
+      "object": "hkvl75-fixed-demo",
+      "seed": 0,
+      "success": false,
+      "bilateral_contact": true,
+      "lifted": false,
+      "transferred": false,
+      "placed": false,
+      "max_lift_m": 0.0003,
+      "transfer_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ]
+    },
+    {
+      "object": "hkvl75-fixed-demo",
+      "seed": 1,
+      "success": false,
+      "bilateral_contact": true,
+      "lifted": false,
+      "transferred": false,
+      "placed": false,
+      "max_lift_m": 0.0003,
+      "transfer_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ]
+    },
+    {
+      "object": "hkvl75-fixed-demo",
+      "seed": 2,
+      "success": false,
+      "bilateral_contact": true,
+      "lifted": false,
+      "transferred": false,
+      "placed": false,
+      "max_lift_m": 0.0003,
+      "transfer_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ]
+    },
+    {
+      "object": "hkvl75-fixed-demo",
+      "seed": 3,
+      "success": false,
+      "bilateral_contact": true,
+      "lifted": false,
+      "transferred": false,
+      "placed": false,
+      "max_lift_m": 0.0003,
+      "transfer_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ]
+    },
+    {
+      "object": "hkvl75-fixed-demo",
+      "seed": 4,
+      "success": false,
+      "bilateral_contact": true,
+      "lifted": false,
+      "transferred": false,
+      "placed": false,
+      "max_lift_m": 0.0003,
+      "transfer_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ]
+    },
+    {
+      "object": "hkvl75-fixed-demo",
+      "seed": 5,
+      "success": false,
+      "bilateral_contact": true,
+      "lifted": false,
+      "transferred": false,
+      "placed": false,
+      "max_lift_m": 0.0003,
+      "transfer_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ]
+    },
+    {
+      "object": "hkvl75-fixed-demo",
+      "seed": 6,
+      "success": false,
+      "bilateral_contact": true,
+      "lifted": false,
+      "transferred": false,
+      "placed": false,
+      "max_lift_m": 0.0003,
+      "transfer_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ]
+    },
+    {
+      "object": "hkvl75-fixed-demo",
+      "seed": 7,
+      "success": false,
+      "bilateral_contact": true,
+      "lifted": false,
+      "transferred": false,
+      "placed": false,
+      "max_lift_m": 0.0003,
+      "transfer_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ]
+    },
+    {
+      "object": "hkvl75-fixed-demo",
+      "seed": 8,
+      "success": false,
+      "bilateral_contact": true,
+      "lifted": false,
+      "transferred": false,
+      "placed": false,
+      "max_lift_m": 0.0003,
+      "transfer_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ]
+    },
+    {
+      "object": "hkvl75-fixed-demo",
+      "seed": 9,
+      "success": false,
+      "bilateral_contact": true,
+      "lifted": false,
+      "transferred": false,
+      "placed": false,
+      "max_lift_m": 0.0003,
+      "transfer_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ]
+    },
+    {
+      "object": "hkvl75-fixed-demo",
+      "seed": 10,
+      "success": false,
+      "bilateral_contact": true,
+      "lifted": false,
+      "transferred": false,
+      "placed": false,
+      "max_lift_m": 0.0003,
+      "transfer_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ]
+    },
+    {
+      "object": "hkvl75-fixed-demo",
+      "seed": 11,
+      "success": false,
+      "bilateral_contact": true,
+      "lifted": false,
+      "transferred": false,
+      "placed": false,
+      "max_lift_m": 0.0003,
+      "transfer_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ]
+    },
+    {
+      "object": "hkvl75-fixed-demo",
+      "seed": 12,
+      "success": false,
+      "bilateral_contact": true,
+      "lifted": false,
+      "transferred": false,
+      "placed": false,
+      "max_lift_m": 0.0003,
+      "transfer_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ]
+    },
+    {
+      "object": "hkvl75-fixed-demo",
+      "seed": 13,
+      "success": false,
+      "bilateral_contact": true,
+      "lifted": false,
+      "transferred": false,
+      "placed": false,
+      "max_lift_m": 0.0003,
+      "transfer_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ]
+    },
+    {
+      "object": "hkvl75-fixed-demo",
+      "seed": 14,
+      "success": false,
+      "bilateral_contact": true,
+      "lifted": false,
+      "transferred": false,
+      "placed": false,
+      "max_lift_m": 0.0003,
+      "transfer_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ]
+    },
+    {
+      "object": "hkvl75-fixed-demo",
+      "seed": 15,
+      "success": false,
+      "bilateral_contact": true,
+      "lifted": false,
+      "transferred": false,
+      "placed": false,
+      "max_lift_m": 0.0003,
+      "transfer_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ]
+    },
+    {
+      "object": "hkvl75-fixed-demo",
+      "seed": 16,
+      "success": false,
+      "bilateral_contact": true,
+      "lifted": false,
+      "transferred": false,
+      "placed": false,
+      "max_lift_m": 0.0003,
+      "transfer_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ]
+    },
+    {
+      "object": "hkvl75-fixed-demo",
+      "seed": 17,
+      "success": false,
+      "bilateral_contact": true,
+      "lifted": false,
+      "transferred": false,
+      "placed": false,
+      "max_lift_m": 0.0003,
+      "transfer_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ]
+    },
+    {
+      "object": "hkvl75-fixed-demo",
+      "seed": 18,
+      "success": false,
+      "bilateral_contact": true,
+      "lifted": false,
+      "transferred": false,
+      "placed": false,
+      "max_lift_m": 0.0003,
+      "transfer_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ]
+    },
+    {
+      "object": "hkvl75-fixed-demo",
+      "seed": 19,
+      "success": false,
+      "bilateral_contact": true,
+      "lifted": false,
+      "transferred": false,
+      "placed": false,
+      "max_lift_m": 0.0003,
+      "transfer_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.0002,
+        -0.0001
+      ]
+    }
+  ]
+}

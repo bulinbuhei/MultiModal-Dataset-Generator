@@ -1,0 +1,32 @@
+{
+  "robot": "Dobot CR5 with TG9801 gripper",
+  "object": "Coke Can",
+  "object_source": "Coke Can Assembly.fbx",
+  "object_visual_parts": 4,
+  "object_extents_m": [
+    0.064818,
+    0.064818,
+    0.115
+  ],
+  "object_mass_kg": 0.37,
+  "randomized": false,
+  "random_seed": null,
+  "initial_object_position_m": [
+    0.531,
+    -0.093,
+    0.2775
+  ],
+  "grasp_mode": "hybrid",
+  "grasp_method": "position-controlled mirrored fingers + bilateral-contact weld latch",
+  "arm_ik": "mocap full-pose target + 6-DoF weld equality",
+  "grasped": true,
+  "bilateral_contact": true,
+  "max_contact_force_n": 5.9427,
+  "released": true,
+  "max_lift_m": 0.1999,
+  "transfer_distance_m": 0.18,
+  "final_height_error_m": -0.0001,
+  "median_arm_error_mm": 1.1358,
+  "max_arm_error_mm": 2.4898,
+  "rendered_frames": 149
+}

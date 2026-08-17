@@ -1,0 +1,48 @@
+{
+  "format": "cr5-multimodal-capture-v1",
+  "synchronization": "All modalities sharing a frame index are rendered from one MuJoCo state.",
+  "robot": "Dobot CR5 with TG9801 gripper",
+  "object_key": "tennis",
+  "object_name": "Tennis Ball",
+  "object_extents_m": [
+    0.066667,
+    0.067,
+    0.066727
+  ],
+  "object_mass_kg": 0.057,
+  "grasp_mode": "physics",
+  "physics_timestep_s": 0.002,
+  "modalities": [
+    "rgb",
+    "depth",
+    "seg",
+    "state"
+  ],
+  "joint_names": [
+    "joint1",
+    "joint2",
+    "joint3",
+    "joint4",
+    "joint5",
+    "joint6",
+    "finger_left",
+    "finger_right"
+  ],
+  "camera_names": [
+    "front"
+  ],
+  "frame_count": 20,
+  "phase_frame_counts": {
+    "approach": 2,
+    "descend": 3,
+    "close": 2,
+    "lift": 3,
+    "transfer": 3,
+    "place": 3,
+    "release": 1,
+    "retreat": 3
+  },
+  "grasped": true,
+  "released": true,
+  "bilateral_contact": true
+}

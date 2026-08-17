@@ -1,0 +1,418 @@
+{
+  "grasp_mode": "physics",
+  "success_definition": "bilateral contact + lift >= 0.12 m + transfer >= 0.12 m + final placement tolerance",
+  "overall": {
+    "successes": 20,
+    "trials": 20,
+    "success_rate": 1.0
+  },
+  "per_object": {
+    "fixture-cmd-smoke": {
+      "successes": 20,
+      "trials": 20,
+      "success_rate": 1.0
+    }
+  },
+  "trials": [
+    {
+      "object": "fixture-cmd-smoke",
+      "seed": 0,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2003,
+      "transfer_delta_m": [
+        0.0013,
+        0.1713,
+        0.2003
+      ],
+      "final_delta_m": [
+        0.0023,
+        0.18,
+        -0.0001
+      ]
+    },
+    {
+      "object": "fixture-cmd-smoke",
+      "seed": 1,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2002,
+      "transfer_delta_m": [
+        0.0012,
+        0.1713,
+        0.2002
+      ],
+      "final_delta_m": [
+        0.0021,
+        0.18,
+        -0.0001
+      ]
+    },
+    {
+      "object": "fixture-cmd-smoke",
+      "seed": 2,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2001,
+      "transfer_delta_m": [
+        0.0012,
+        0.1713,
+        0.2001
+      ],
+      "final_delta_m": [
+        0.0021,
+        0.18,
+        -0.0001
+      ]
+    },
+    {
+      "object": "fixture-cmd-smoke",
+      "seed": 3,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2001,
+      "transfer_delta_m": [
+        0.0012,
+        0.1713,
+        0.2001
+      ],
+      "final_delta_m": [
+        0.002,
+        0.18,
+        -0.0001
+      ]
+    },
+    {
+      "object": "fixture-cmd-smoke",
+      "seed": 4,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2025,
+      "transfer_delta_m": [
+        0.0027,
+        0.1712,
+        0.2023
+      ],
+      "final_delta_m": [
+        0.0055,
+        0.1799,
+        -0.0001
+      ]
+    },
+    {
+      "object": "fixture-cmd-smoke",
+      "seed": 5,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2004,
+      "transfer_delta_m": [
+        0.0014,
+        0.1713,
+        0.2004
+      ],
+      "final_delta_m": [
+        0.0028,
+        0.18,
+        -0.0001
+      ]
+    },
+    {
+      "object": "fixture-cmd-smoke",
+      "seed": 6,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2002,
+      "transfer_delta_m": [
+        0.0013,
+        0.1713,
+        0.2002
+      ],
+      "final_delta_m": [
+        0.0022,
+        0.18,
+        -0.0001
+      ]
+    },
+    {
+      "object": "fixture-cmd-smoke",
+      "seed": 7,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2003,
+      "transfer_delta_m": [
+        0.0013,
+        0.1713,
+        0.2003
+      ],
+      "final_delta_m": [
+        0.0022,
+        0.18,
+        -0.0001
+      ]
+    },
+    {
+      "object": "fixture-cmd-smoke",
+      "seed": 8,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2002,
+      "transfer_delta_m": [
+        0.0012,
+        0.1713,
+        0.2002
+      ],
+      "final_delta_m": [
+        0.0019,
+        0.18,
+        -0.0001
+      ]
+    },
+    {
+      "object": "fixture-cmd-smoke",
+      "seed": 9,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2008,
+      "transfer_delta_m": [
+        0.0018,
+        0.1713,
+        0.2008
+      ],
+      "final_delta_m": [
+        0.0032,
+        0.18,
+        -0.0001
+      ]
+    },
+    {
+      "object": "fixture-cmd-smoke",
+      "seed": 10,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2052,
+      "transfer_delta_m": [
+        0.0057,
+        0.1713,
+        0.2052
+      ],
+      "final_delta_m": [
+        0.008,
+        0.18,
+        -0.0001
+      ]
+    },
+    {
+      "object": "fixture-cmd-smoke",
+      "seed": 11,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2001,
+      "transfer_delta_m": [
+        0.0012,
+        0.1713,
+        0.2001
+      ],
+      "final_delta_m": [
+        0.002,
+        0.18,
+        -0.0001
+      ]
+    },
+    {
+      "object": "fixture-cmd-smoke",
+      "seed": 12,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2002,
+      "transfer_delta_m": [
+        0.0012,
+        0.1713,
+        0.2002
+      ],
+      "final_delta_m": [
+        0.0019,
+        0.18,
+        -0.0001
+      ]
+    },
+    {
+      "object": "fixture-cmd-smoke",
+      "seed": 13,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2013,
+      "transfer_delta_m": [
+        0.0018,
+        0.1712,
+        0.2011
+      ],
+      "final_delta_m": [
+        0.0043,
+        0.1799,
+        -0.0001
+      ]
+    },
+    {
+      "object": "fixture-cmd-smoke",
+      "seed": 14,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2005,
+      "transfer_delta_m": [
+        0.0015,
+        0.1713,
+        0.2005
+      ],
+      "final_delta_m": [
+        0.0027,
+        0.1799,
+        -0.0001
+      ]
+    },
+    {
+      "object": "fixture-cmd-smoke",
+      "seed": 15,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2003,
+      "transfer_delta_m": [
+        0.0013,
+        0.1713,
+        0.2003
+      ],
+      "final_delta_m": [
+        0.0024,
+        0.18,
+        -0.0001
+      ]
+    },
+    {
+      "object": "fixture-cmd-smoke",
+      "seed": 16,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2002,
+      "transfer_delta_m": [
+        0.0013,
+        0.1713,
+        0.2002
+      ],
+      "final_delta_m": [
+        0.0022,
+        0.18,
+        -0.0001
+      ]
+    },
+    {
+      "object": "fixture-cmd-smoke",
+      "seed": 17,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2009,
+      "transfer_delta_m": [
+        0.0019,
+        0.1713,
+        0.2009
+      ],
+      "final_delta_m": [
+        0.0032,
+        0.18,
+        -0.0001
+      ]
+    },
+    {
+      "object": "fixture-cmd-smoke",
+      "seed": 18,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2002,
+      "transfer_delta_m": [
+        0.0012,
+        0.1713,
+        0.2002
+      ],
+      "final_delta_m": [
+        0.002,
+        0.18,
+        -0.0001
+      ]
+    },
+    {
+      "object": "fixture-cmd-smoke",
+      "seed": 19,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2002,
+      "transfer_delta_m": [
+        0.0012,
+        0.1713,
+        0.2002
+      ],
+      "final_delta_m": [
+        0.002,
+        0.18,
+        -0.0001
+      ]
+    }
+  ]
+}

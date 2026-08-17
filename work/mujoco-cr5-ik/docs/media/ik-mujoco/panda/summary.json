@@ -1,0 +1,25 @@
+{
+  "robot": "Franka Emika Panda with Panda Hand",
+  "source": "panda.urdf kinematics + ManiSkill high-resolution Franka GLB visuals",
+  "method": "MuJoCo mocap full-pose target + weld + passive posture springs",
+  "joint_dofs": 7,
+  "gripper_dofs": 2,
+  "redundancy_resolution": "passive joint springs around the Panda ready posture",
+  "jacobian_or_analytic_ik": false,
+  "actuators": 0,
+  "duration_s": 8.0,
+  "rendered_frames": 130,
+  "median_position_error_mm": 0.3718,
+  "p95_position_error_mm": 0.5393,
+  "max_position_error_mm": 0.5727,
+  "max_orientation_error_deg": 0.0476,
+  "joint_motion_range_deg": [
+    4.386,
+    19.1,
+    5.73,
+    21.608,
+    10.289,
+    11.921,
+    9.607
+  ]
+}

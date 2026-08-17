@@ -1,0 +1,37 @@
+{
+  "key": "tennis",
+  "display_name": "Tennis Ball",
+  "source": "Tennis Ball.fbx",
+  "scale_from_fbx": 0.0004926470588235294,
+  "extents_m": [
+    0.066667,
+    0.067,
+    0.066727
+  ],
+  "parts": [
+    {
+      "file": "tennis_part_00.obj",
+      "material": "carpet color2 2d_5",
+      "rgba": [
+        0.7059,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "vertices": 759,
+      "triangles": 1362
+    },
+    {
+      "file": "tennis_part_01.obj",
+      "material": "cotton white 2d_8",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "vertices": 807,
+      "triangles": 1462
+    }
+  ]
+}

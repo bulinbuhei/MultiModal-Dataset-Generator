@@ -1,0 +1,121 @@
+{
+  "key": "rubik",
+  "display_name": "Rubik Cube",
+  "source": "Rubik.fbx",
+  "scale_from_fbx": 0.0019120674898474815,
+  "extents_m": [
+    0.057,
+    0.057,
+    0.057
+  ],
+  "parts": [
+    {
+      "file": "rubik_part_00.obj",
+      "material": "color_5",
+      "rgba": [
+        0.95,
+        0.95,
+        0.95,
+        1.0
+      ],
+      "vertices": 1570,
+      "triangles": 1558
+    },
+    {
+      "file": "rubik_part_01.obj",
+      "material": "color_8",
+      "rgba": [
+        0.4819,
+        0.4819,
+        0.4819,
+        1.0
+      ],
+      "vertices": 15204,
+      "triangles": 15084
+    },
+    {
+      "file": "rubik_part_02.obj",
+      "material": "color_101, color_104, color_149, color_194, color_239, color_26, color_284, color_320, color_35, color_50, color_95, color_98",
+      "rgba": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "vertices": 27896,
+      "triangles": 39032
+    },
+    {
+      "file": "rubik_part_03.obj",
+      "material": "color_105",
+      "rgba": [
+        0.0,
+        0.0,
+        0.96,
+        1.0
+      ],
+      "vertices": 396,
+      "triangles": 378
+    },
+    {
+      "file": "rubik_part_04.obj",
+      "material": "color_106, color_150, color_195, color_240, color_285, color_321",
+      "rgba": [
+        0.96,
+        0.96,
+        0.96,
+        1.0
+      ],
+      "vertices": 2772,
+      "triangles": 2646
+    },
+    {
+      "file": "rubik_part_05.obj",
+      "material": "color_151",
+      "rgba": [
+        0.0,
+        0.96,
+        0.0,
+        1.0
+      ],
+      "vertices": 396,
+      "triangles": 378
+    },
+    {
+      "file": "rubik_part_06.obj",
+      "material": "color_196",
+      "rgba": [
+        0.96,
+        0.4819,
+        0.0,
+        1.0
+      ],
+      "vertices": 396,
+      "triangles": 378
+    },
+    {
+      "file": "rubik_part_07.obj",
+      "material": "color_241",
+      "rgba": [
+        0.96,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "vertices": 396,
+      "triangles": 378
+    },
+    {
+      "file": "rubik_part_08.obj",
+      "material": "color_322",
+      "rgba": [
+        0.96,
+        0.96,
+        0.0,
+        1.0
+      ],
+      "vertices": 396,
+      "triangles": 378
+    }
+  ]
+}

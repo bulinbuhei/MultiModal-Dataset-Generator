@@ -1,0 +1,12 @@
+{
+  "cameras": [
+    {
+      "name": "custom_oblique",
+      "lookat_m": [0.3, 0.0, 0.38],
+      "distance_m": 1.45,
+      "azimuth_deg": 142.0,
+      "elevation_deg": -20.0,
+      "vertical_fov_deg": 45.0
+    }
+  ]
+}

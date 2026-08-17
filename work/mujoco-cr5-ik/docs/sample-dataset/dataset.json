@@ -1,0 +1,30 @@
+{
+  "format": "cr5-multimodal-dataset-v1",
+  "object": "tennis",
+  "episodes": 1,
+  "randomized": true,
+  "grasp_mode": "physics",
+  "fps": 2.0,
+  "resolution": [
+    320,
+    240
+  ],
+  "modalities": [
+    "rgb",
+    "depth",
+    "seg",
+    "state"
+  ],
+  "cameras": [
+    "front"
+  ],
+  "captures": [
+    {
+      "name": "capture_000000",
+      "seed": 42,
+      "frames": 20,
+      "grasped": true,
+      "released": true
+    }
+  ]
+}

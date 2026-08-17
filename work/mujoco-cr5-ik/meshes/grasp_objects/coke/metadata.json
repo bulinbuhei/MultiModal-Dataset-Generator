@@ -1,0 +1,61 @@
+{
+  "key": "coke",
+  "display_name": "Coke Can",
+  "source": "Coke Can Assembly.fbx",
+  "scale_from_fbx": 0.0009971975716146465,
+  "extents_m": [
+    0.064818,
+    0.064818,
+    0.115
+  ],
+  "parts": [
+    {
+      "file": "coke_part_00.obj",
+      "material": "satin finish aluminum_6",
+      "rgba": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "vertices": 18459,
+      "triangles": 21760
+    },
+    {
+      "file": "coke_part_01.obj",
+      "material": "satin finish aluminum_9",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "vertices": 44877,
+      "triangles": 44583
+    },
+    {
+      "file": "coke_part_02.obj",
+      "material": "brushed zinc_12, brushed zinc_15",
+      "rgba": [
+        0.9882,
+        1.0,
+        0.9882,
+        1.0
+      ],
+      "vertices": 9383,
+      "triangles": 17935
+    },
+    {
+      "file": "coke_part_03.obj",
+      "material": "matte zinc_18, matte zinc_22",
+      "rgba": [
+        0.8314,
+        0.8392,
+        0.8314,
+        1.0
+      ],
+      "vertices": 5331,
+      "triangles": 7744
+    }
+  ]
+}

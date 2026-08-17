@@ -1,0 +1,32 @@
+{
+  "robot": "Dobot CR5 with HKVL-75 force sensor and TG9801 gripper",
+  "gripper_source": "gazebo_cr5_with_gripper.urdf",
+  "wrist_stack": [
+    "HKVL-75 fixed flange STEP",
+    "HKVL-75 six-axis force sensor STEP",
+    "CR5 adapter flange STEP",
+    "TG9801 gripper"
+  ],
+  "method": "MuJoCo mocap full-pose target + 6-DoF weld equality",
+  "joint_dofs": 6,
+  "gripper_dofs": 2,
+  "tracked_body": "tcp_link",
+  "tcp_offset_from_gripper_base_m": 0.086,
+  "tcp_alignment": "measured visual finger-tip plane; source URDF tcp is 0.173 m",
+  "jacobian_or_analytic_ik": false,
+  "actuators": 0,
+  "duration_s": 8.0,
+  "rendered_frames": 130,
+  "median_position_error_mm": 0.3929,
+  "p95_position_error_mm": 0.5559,
+  "max_position_error_mm": 0.5903,
+  "max_orientation_error_deg": 0.0282,
+  "joint_motion_range_deg": [
+    8.708,
+    13.133,
+    25.017,
+    14.543,
+    2.106,
+    9.363
+  ]
+}

@@ -1,0 +1,1228 @@
+{
+  "grasp_mode": "physics",
+  "success_definition": "bilateral contact + lift >= 0.12 m + transfer >= 0.12 m + final placement tolerance",
+  "overall": {
+    "successes": 60,
+    "trials": 60,
+    "success_rate": 1.0
+  },
+  "per_object": {
+    "tennis": {
+      "successes": 20,
+      "trials": 20,
+      "success_rate": 1.0
+    },
+    "coke": {
+      "successes": 20,
+      "trials": 20,
+      "success_rate": 1.0
+    },
+    "rubik": {
+      "successes": 20,
+      "trials": 20,
+      "success_rate": 1.0
+    }
+  },
+  "trials": [
+    {
+      "object": "tennis",
+      "seed": 0,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2,
+      "transfer_delta_m": [
+        -0.0,
+        0.1714,
+        0.2
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1804,
+        -0.0002
+      ]
+    },
+    {
+      "object": "tennis",
+      "seed": 1,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2,
+      "transfer_delta_m": [
+        -0.0,
+        0.1716,
+        0.2
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1808,
+        -0.0002
+      ]
+    },
+    {
+      "object": "tennis",
+      "seed": 2,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.1999,
+      "transfer_delta_m": [
+        -0.0,
+        0.1714,
+        0.1999
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1804,
+        -0.0002
+      ]
+    },
+    {
+      "object": "tennis",
+      "seed": 3,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.1999,
+      "transfer_delta_m": [
+        -0.0,
+        0.1714,
+        0.1999
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1804,
+        -0.0002
+      ]
+    },
+    {
+      "object": "tennis",
+      "seed": 4,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2004,
+      "transfer_delta_m": [
+        -0.0,
+        0.1715,
+        0.2004
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1807,
+        -0.0002
+      ]
+    },
+    {
+      "object": "tennis",
+      "seed": 5,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2001,
+      "transfer_delta_m": [
+        -0.0,
+        0.1715,
+        0.2001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1808,
+        -0.0002
+      ]
+    },
+    {
+      "object": "tennis",
+      "seed": 6,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2,
+      "transfer_delta_m": [
+        -0.0,
+        0.1714,
+        0.2
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1804,
+        -0.0002
+      ]
+    },
+    {
+      "object": "tennis",
+      "seed": 7,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2,
+      "transfer_delta_m": [
+        -0.0,
+        0.1715,
+        0.2
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1808,
+        -0.0002
+      ]
+    },
+    {
+      "object": "tennis",
+      "seed": 8,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2,
+      "transfer_delta_m": [
+        -0.0,
+        0.1716,
+        0.2
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1808,
+        -0.0002
+      ]
+    },
+    {
+      "object": "tennis",
+      "seed": 9,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2003,
+      "transfer_delta_m": [
+        -0.0,
+        0.1714,
+        0.2003
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1804,
+        -0.0002
+      ]
+    },
+    {
+      "object": "tennis",
+      "seed": 10,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2017,
+      "transfer_delta_m": [
+        -0.0,
+        0.1713,
+        0.2017
+      ],
+      "final_delta_m": [
+        -0.0001,
+        0.1803,
+        -0.0002
+      ]
+    },
+    {
+      "object": "tennis",
+      "seed": 11,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.1999,
+      "transfer_delta_m": [
+        -0.0,
+        0.1714,
+        0.1999
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1806,
+        -0.0002
+      ]
+    },
+    {
+      "object": "tennis",
+      "seed": 12,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2,
+      "transfer_delta_m": [
+        -0.0,
+        0.1716,
+        0.2
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1808,
+        -0.0002
+      ]
+    },
+    {
+      "object": "tennis",
+      "seed": 13,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2002,
+      "transfer_delta_m": [
+        -0.0,
+        0.1716,
+        0.2002
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.181,
+        -0.0002
+      ]
+    },
+    {
+      "object": "tennis",
+      "seed": 14,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2002,
+      "transfer_delta_m": [
+        -0.0,
+        0.1714,
+        0.2002
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1805,
+        -0.0002
+      ]
+    },
+    {
+      "object": "tennis",
+      "seed": 15,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2,
+      "transfer_delta_m": [
+        -0.0,
+        0.1715,
+        0.2
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1807,
+        -0.0002
+      ]
+    },
+    {
+      "object": "tennis",
+      "seed": 16,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2,
+      "transfer_delta_m": [
+        -0.0,
+        0.1714,
+        0.2
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1805,
+        -0.0002
+      ]
+    },
+    {
+      "object": "tennis",
+      "seed": 17,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2003,
+      "transfer_delta_m": [
+        -0.0,
+        0.1713,
+        0.2003
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1803,
+        -0.0002
+      ]
+    },
+    {
+      "object": "tennis",
+      "seed": 18,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2,
+      "transfer_delta_m": [
+        -0.0,
+        0.1715,
+        0.2
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1807,
+        -0.0002
+      ]
+    },
+    {
+      "object": "tennis",
+      "seed": 19,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2,
+      "transfer_delta_m": [
+        -0.0,
+        0.1715,
+        0.2
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1808,
+        -0.0002
+      ]
+    },
+    {
+      "object": "coke",
+      "seed": 0,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2003,
+      "transfer_delta_m": [
+        -0.0,
+        0.1714,
+        0.2003
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1804,
+        -0.0001
+      ]
+    },
+    {
+      "object": "coke",
+      "seed": 1,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2003,
+      "transfer_delta_m": [
+        -0.0,
+        0.1716,
+        0.2003
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1809,
+        -0.0001
+      ]
+    },
+    {
+      "object": "coke",
+      "seed": 2,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2002,
+      "transfer_delta_m": [
+        -0.0001,
+        0.1714,
+        0.2002
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1804,
+        -0.0001
+      ]
+    },
+    {
+      "object": "coke",
+      "seed": 3,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2002,
+      "transfer_delta_m": [
+        -0.0001,
+        0.1714,
+        0.2002
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1804,
+        -0.0001
+      ]
+    },
+    {
+      "object": "coke",
+      "seed": 4,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.204,
+      "transfer_delta_m": [
+        -0.0013,
+        0.1716,
+        0.2037
+      ],
+      "final_delta_m": [
+        0.0001,
+        0.1815,
+        -0.0001
+      ]
+    },
+    {
+      "object": "coke",
+      "seed": 5,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2006,
+      "transfer_delta_m": [
+        -0.0,
+        0.1716,
+        0.2006
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1812,
+        -0.0001
+      ]
+    },
+    {
+      "object": "coke",
+      "seed": 6,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2002,
+      "transfer_delta_m": [
+        -0.0,
+        0.1714,
+        0.2002
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1804,
+        -0.0001
+      ]
+    },
+    {
+      "object": "coke",
+      "seed": 7,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2003,
+      "transfer_delta_m": [
+        -0.0,
+        0.1716,
+        0.2003
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1809,
+        -0.0001
+      ]
+    },
+    {
+      "object": "coke",
+      "seed": 8,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2002,
+      "transfer_delta_m": [
+        -0.0,
+        0.1716,
+        0.2002
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1809,
+        -0.0001
+      ]
+    },
+    {
+      "object": "coke",
+      "seed": 9,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2025,
+      "transfer_delta_m": [
+        -0.0,
+        0.1714,
+        0.2025
+      ],
+      "final_delta_m": [
+        -0.0001,
+        0.1805,
+        -0.0001
+      ]
+    },
+    {
+      "object": "coke",
+      "seed": 10,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2057,
+      "transfer_delta_m": [
+        -0.0011,
+        0.1712,
+        0.2057
+      ],
+      "final_delta_m": [
+        0.0002,
+        0.1806,
+        -0.0001
+      ]
+    },
+    {
+      "object": "coke",
+      "seed": 11,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2002,
+      "transfer_delta_m": [
+        -0.0,
+        0.1714,
+        0.2002
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1806,
+        -0.0001
+      ]
+    },
+    {
+      "object": "coke",
+      "seed": 12,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2002,
+      "transfer_delta_m": [
+        -0.0,
+        0.1716,
+        0.2002
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1808,
+        -0.0001
+      ]
+    },
+    {
+      "object": "coke",
+      "seed": 13,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2012,
+      "transfer_delta_m": [
+        -0.0011,
+        0.1716,
+        0.2011
+      ],
+      "final_delta_m": [
+        -0.0001,
+        0.182,
+        -0.0001
+      ]
+    },
+    {
+      "object": "coke",
+      "seed": 14,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2007,
+      "transfer_delta_m": [
+        -0.0,
+        0.1714,
+        0.2007
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1806,
+        -0.0001
+      ]
+    },
+    {
+      "object": "coke",
+      "seed": 15,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2004,
+      "transfer_delta_m": [
+        -0.0,
+        0.1716,
+        0.2004
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1809,
+        -0.0001
+      ]
+    },
+    {
+      "object": "coke",
+      "seed": 16,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2003,
+      "transfer_delta_m": [
+        -0.0,
+        0.1714,
+        0.2003
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1805,
+        -0.0001
+      ]
+    },
+    {
+      "object": "coke",
+      "seed": 17,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2028,
+      "transfer_delta_m": [
+        -0.0001,
+        0.1713,
+        0.2028
+      ],
+      "final_delta_m": [
+        -0.0001,
+        0.1803,
+        -0.0001
+      ]
+    },
+    {
+      "object": "coke",
+      "seed": 18,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2002,
+      "transfer_delta_m": [
+        -0.0,
+        0.1715,
+        0.2002
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1807,
+        -0.0001
+      ]
+    },
+    {
+      "object": "coke",
+      "seed": 19,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2002,
+      "transfer_delta_m": [
+        -0.0,
+        0.1716,
+        0.2002
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1808,
+        -0.0001
+      ]
+    },
+    {
+      "object": "rubik",
+      "seed": 0,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2001,
+      "transfer_delta_m": [
+        -0.0,
+        0.1714,
+        0.2001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1804,
+        -0.0001
+      ]
+    },
+    {
+      "object": "rubik",
+      "seed": 1,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2001,
+      "transfer_delta_m": [
+        -0.0,
+        0.1716,
+        0.2001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1808,
+        -0.0001
+      ]
+    },
+    {
+      "object": "rubik",
+      "seed": 2,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2,
+      "transfer_delta_m": [
+        -0.0,
+        0.1714,
+        0.2
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1804,
+        -0.0001
+      ]
+    },
+    {
+      "object": "rubik",
+      "seed": 3,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2001,
+      "transfer_delta_m": [
+        -0.0,
+        0.1714,
+        0.2001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1804,
+        -0.0001
+      ]
+    },
+    {
+      "object": "rubik",
+      "seed": 4,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2004,
+      "transfer_delta_m": [
+        -0.0,
+        0.1715,
+        0.2004
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1806,
+        -0.0001
+      ]
+    },
+    {
+      "object": "rubik",
+      "seed": 5,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2002,
+      "transfer_delta_m": [
+        -0.0,
+        0.1715,
+        0.2002
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1808,
+        -0.0001
+      ]
+    },
+    {
+      "object": "rubik",
+      "seed": 6,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2001,
+      "transfer_delta_m": [
+        -0.0,
+        0.1714,
+        0.2001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1804,
+        -0.0001
+      ]
+    },
+    {
+      "object": "rubik",
+      "seed": 7,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2001,
+      "transfer_delta_m": [
+        -0.0,
+        0.1715,
+        0.2001
+      ],
+      "final_delta_m": [
+        -0.0001,
+        0.1808,
+        -0.0001
+      ]
+    },
+    {
+      "object": "rubik",
+      "seed": 8,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2001,
+      "transfer_delta_m": [
+        -0.0,
+        0.1716,
+        0.2001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1808,
+        -0.0001
+      ]
+    },
+    {
+      "object": "rubik",
+      "seed": 9,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2003,
+      "transfer_delta_m": [
+        -0.0,
+        0.1714,
+        0.2003
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1804,
+        -0.0001
+      ]
+    },
+    {
+      "object": "rubik",
+      "seed": 10,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2008,
+      "transfer_delta_m": [
+        -0.0,
+        0.1714,
+        0.2008
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1804,
+        -0.0001
+      ]
+    },
+    {
+      "object": "rubik",
+      "seed": 11,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2,
+      "transfer_delta_m": [
+        -0.0,
+        0.1714,
+        0.2
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1806,
+        -0.0001
+      ]
+    },
+    {
+      "object": "rubik",
+      "seed": 12,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2001,
+      "transfer_delta_m": [
+        -0.0,
+        0.1716,
+        0.2001
+      ],
+      "final_delta_m": [
+        -0.0001,
+        0.1808,
+        -0.0001
+      ]
+    },
+    {
+      "object": "rubik",
+      "seed": 13,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2003,
+      "transfer_delta_m": [
+        -0.0,
+        0.1716,
+        0.2003
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1809,
+        -0.0001
+      ]
+    },
+    {
+      "object": "rubik",
+      "seed": 14,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2002,
+      "transfer_delta_m": [
+        -0.0,
+        0.1714,
+        0.2002
+      ],
+      "final_delta_m": [
+        -0.0001,
+        0.1804,
+        -0.0001
+      ]
+    },
+    {
+      "object": "rubik",
+      "seed": 15,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2001,
+      "transfer_delta_m": [
+        -0.0,
+        0.1715,
+        0.2001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1807,
+        -0.0001
+      ]
+    },
+    {
+      "object": "rubik",
+      "seed": 16,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2001,
+      "transfer_delta_m": [
+        -0.0,
+        0.1714,
+        0.2001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1805,
+        -0.0001
+      ]
+    },
+    {
+      "object": "rubik",
+      "seed": 17,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2003,
+      "transfer_delta_m": [
+        -0.0,
+        0.1713,
+        0.2003
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1803,
+        -0.0001
+      ]
+    },
+    {
+      "object": "rubik",
+      "seed": 18,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2001,
+      "transfer_delta_m": [
+        -0.0,
+        0.1715,
+        0.2001
+      ],
+      "final_delta_m": [
+        -0.0001,
+        0.1806,
+        -0.0001
+      ]
+    },
+    {
+      "object": "rubik",
+      "seed": 19,
+      "success": true,
+      "bilateral_contact": true,
+      "lifted": true,
+      "transferred": true,
+      "placed": true,
+      "max_lift_m": 0.2001,
+      "transfer_delta_m": [
+        -0.0,
+        0.1715,
+        0.2001
+      ],
+      "final_delta_m": [
+        -0.0,
+        0.1808,
+        -0.0001
+      ]
+    }
+  ]
+}

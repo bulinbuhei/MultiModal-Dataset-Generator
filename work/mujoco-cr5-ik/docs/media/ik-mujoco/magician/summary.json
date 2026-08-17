@@ -1,0 +1,13 @@
+{
+  "robot": "Dobot Magician, converted from the Unity COLLADA assets",
+  "method": "MuJoCo mocap target + 6-DoF weld equality",
+  "joint_dofs": 5,
+  "jacobian_or_analytic_ik": false,
+  "actuators": 0,
+  "duration_s": 8.0,
+  "rendered_frames": 130,
+  "median_error_mm": 0.7387,
+  "p95_error_mm": 2.4778,
+  "max_error_mm": 2.5656,
+  "final_error_mm": 1.3675
+}
